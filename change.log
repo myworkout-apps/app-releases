@@ -1,7 +1,7 @@
 {
-  "version_code": 220,
-  "version_name": "2.2.2",
+  "version_code": 221,
+  "version_name": "2.2.3",
   "download_url": "https://raw.githubusercontent.com/myworkout-apps/app-releases/main/my-workout.apk",
-  "release_notes": "• Nuovo Modulo 'Alert & Promemoria Integratori' (in Profilo > Configurazione):\n  - Gestione completa integratori con Preset Rapidi 1-Tap (Creatina, Whey, Omega-3, Multivitaminico, Magnesio, Vitamina D3, Pre-Workout, BCAA/EAA), dosaggio, orario, giorni della settimana e note\n  - Notifiche puntuali Anti-Doze (AlarmManager) attive anche ad app completamente chiusa e ripristinate in automatico al riavvio del dispositivo\n  - Azioni rapide direttamente dalla notifica ('✓ Preso' e '⏰ Rimanda 15 min') sincronizzate con la checklist giornaliera 'Integratori di Oggi'\n  - Esportazione e ripristino opzionale nei backup ZIP (100% compatibile con i vecchi backup)\n• Build OTA v2.2.2 (220) - Rilascio del 23/11/2026 22:20",
+  "release_notes": "• Nuova funzione Esportazione & Importazione Schede di Allenamento (.json e .zip):\n  - Esportazione singola o multipla in formato .json leggero oppure pacchetto .zip con foto personalizzate opzionali (ripristino automatico delle immagini preset del catalogo)\n  - Condivisione diretta verso WhatsApp, Telegram, Email o salvataggio su dispositivo / Google Drive\n  - Anteprima Importazione pre-salvataggio con riepilogo giorni/esercizi, modifica nome/obiettivo, scelta scheda attiva e rilevamento automatico conflitti con rinomina 1-tap\n  - Apertura diretta di file .json e .zip ricevuti da WhatsApp, Telegram, Email o Drive con retrocompatibilità formato legacy\n• Build OTA v2.2.3 (221) - Rilascio del 05/12/2026 09:28",
   "is_mandatory": false
 }
