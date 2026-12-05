@@ -1,7 +1,7 @@
 {
-  "version_code": 221,
-  "version_name": "2.2.3",
+  "version_code": 222,
+  "version_name": "2.2.4",
   "download_url": "https://raw.githubusercontent.com/myworkout-apps/app-releases/main/my-workout.apk",
-  "release_notes": "• Nuova funzione Esportazione & Importazione Schede di Allenamento (.json e .zip):\n  - Esportazione singola o multipla in formato .json leggero oppure pacchetto .zip con foto personalizzate opzionali (ripristino automatico delle immagini preset del catalogo)\n  - Condivisione diretta verso WhatsApp, Telegram, Email o salvataggio su dispositivo / Google Drive\n  - Anteprima Importazione pre-salvataggio con riepilogo giorni/esercizi, modifica nome/obiettivo, scelta scheda attiva e rilevamento automatico conflitti con rinomina 1-tap\n  - Apertura diretta di file .json e .zip ricevuti da WhatsApp, Telegram, Email o Drive con retrocompatibilità formato legacy\n• Build OTA v2.2.3 (221) - Rilascio del 05/12/2026 09:28",
+  "release_notes": "• Nuovo Catalogo Unico Condiviso Mobile & Desktop (exercise_catalog.json v1):\n  - 156 esercizi canonici completi (148 K2 + 8 extra) con sottogruppi e alias storici per compatibilità totale con schede, sessioni e PR esistenti\n  - Sincronizzazione Google Drive / SAF (exercise_catalog.json), Import/Export JSON manuale e canale OTA read-only\n  - Disambiguazione intelligente AI Scanner su Lat machine (Dorso vs Tricipiti) e Panca inclinata (Petto vs Addome)\n  - Migrazione Room non distruttiva v21 -> v22 con salvaguardia assoluta dei dati e retrocompatibilità backup .zip\n• Build OTA v2.2.4 (222) - Rilascio del 05/12/2026 12:16",
   "is_mandatory": false
 }
