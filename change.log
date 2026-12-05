@@ -1,7 +1,7 @@
 {
-  "version_code": 222,
-  "version_name": "2.2.4",
+  "version_code": 223,
+  "version_name": "2.2.5",
   "download_url": "https://raw.githubusercontent.com/myworkout-apps/app-releases/main/my-workout.apk",
-  "release_notes": "• Nuovo Catalogo Unico Condiviso Mobile & Desktop (exercise_catalog.json v1):\n  - 156 esercizi canonici completi (148 K2 + 8 extra) con sottogruppi e alias storici per compatibilità totale con schede, sessioni e PR esistenti\n  - Sincronizzazione Google Drive / SAF (exercise_catalog.json), Import/Export JSON manuale e canale OTA read-only\n  - Disambiguazione intelligente AI Scanner su Lat machine (Dorso vs Tricipiti) e Panca inclinata (Petto vs Addome)\n  - Migrazione Room non distruttiva v21 -> v22 con salvaguardia assoluta dei dati e retrocompatibilità backup .zip\n• Build OTA v2.2.4 (222) - Rilascio del 05/12/2026 12:16",
+  "release_notes": "• Nuova funzione Aggiorna Scheda (Desktop -> Mobile):\n  - Aggiorna qualsiasi scheda esistente da Google Drive/SAF (1 tap) o da file .json/.zip salvato dal Desktop, sia dalla lista schede sia dal dettaglio scheda\n  - Anteprima Diff prima della conferma (+aggiunti, ~modificati, -rimossi su giorni ed esercizi) con avviso automatico se c'è un allenamento in pausa\n  - Aggiornamento atomico in-place: preserva ID scheda/giorni/esercizi, foto scattate dal telefono, video YouTube e tutto lo storico sessioni, set e PR\n  - Opzione Modalità Conservativa per aggiungere/aggiornare senza rimuovere eventuali extra locali\n• Build OTA v2.2.5 (223) - Rilascio del 05/12/2026 12:50",
   "is_mandatory": false
 }
